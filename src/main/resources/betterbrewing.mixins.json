@@ -1,0 +1,15 @@
+{
+  "package": "dev.mechanira.betterbrewing.mixin",
+  "required": true,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_21",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "MixinItems",
+    "MixinSplashPotionItem"
+  ],
+  "client": [],
+  "server": []
+}

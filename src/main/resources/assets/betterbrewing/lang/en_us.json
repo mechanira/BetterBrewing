@@ -1,0 +1,13 @@
+{
+  "itemGroup.betterbrewing": "Example Mod Tab",
+  "block.betterbrewing.example_block": "Example Block",
+  "item.betterbrewing.example_item": "Example Item",
+
+  "betterbrewing.configuration.title": "Example Mod Configs",
+  "betterbrewing.configuration.section.betterbrewing.common.toml": "Example Mod Configs",
+  "betterbrewing.configuration.section.betterbrewing.common.toml.title": "Example Mod Configs",
+  "betterbrewing.configuration.items": "Item List",
+  "betterbrewing.configuration.logDirtBlock": "Log Dirt Block",
+  "betterbrewing.configuration.magicNumberIntroduction": "Magic Number Text",
+  "betterbrewing.configuration.magicNumber": "Magic Number"
+}

@@ -1,0 +1,9 @@
+{
+  "effects": [
+    {
+      "id": "minecraft:night_vision",
+      "duration": 12000,
+      "amplifier": 0
+    }
+  ]
+}
