@@ -8,7 +8,8 @@
   },
   "mixins": [
     "MixinItems",
-    "MixinSplashPotionItem"
+    "MixinSplashPotionItem",
+    "MixinLingeringPotionItem"
   ],
   "client": [],
   "server": []

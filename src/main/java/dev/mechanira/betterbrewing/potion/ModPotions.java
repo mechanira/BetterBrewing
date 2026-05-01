@@ -59,18 +59,17 @@ public class ModPotions {
     public static final Holder<Potion> STRONG_SLOWNESS = POTIONS.register("strong_slowness",
             () -> new Potion("slowness", new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 1500, 3))
     );
-    public static final Holder<Potion> TURTLE_MASTER = POTIONS.register(
-            "turtle_master",
+    public static final Holder<Potion> TURTLE_MASTER = POTIONS.register("turtle_master",
             () -> new Potion("turtle_master", new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 1200, 3),
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 400, 2))
     );
-    public static final Holder<Potion> LONG_TURTLE_MASTER = POTIONS.register(
-            "long_turtle_master",
-            () -> new Potion("turtle_master", new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 2400, 3), new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 2400, 2))
+    public static final Holder<Potion> LONG_TURTLE_MASTER = POTIONS.register("long_turtle_master",
+            () -> new Potion("turtle_master", new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 2400, 3),
+                    new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 2400, 2))
     );
-    public static final Holder<Potion> STRONG_TURTLE_MASTER = POTIONS.register(
-            "strong_turtle_master",
-            () -> new Potion("turtle_master", new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 600, 5), new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 600, 3))
+    public static final Holder<Potion> STRONG_TURTLE_MASTER = POTIONS.register("strong_turtle_master",
+            () -> new Potion("turtle_master", new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 600, 5),
+                    new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 600, 3))
     );
     public static final Holder<Potion> WATER_BREATHING = POTIONS.register("water_breathing",
             () -> new Potion(new MobEffectInstance(MobEffects.WATER_BREATHING, 12000))
@@ -123,7 +122,7 @@ public class ModPotions {
             () -> new Potion("weakness", new MobEffectInstance(MobEffects.WEAKNESS, 12000))
     );
     public static final Holder<Potion> LUCK = POTIONS.register("luck",
-            () -> new Potion("luck", new MobEffectInstance(MobEffects.LUCK, 12000))
+            () -> new Potion(new MobEffectInstance(MobEffects.LUCK, 12000))
     );
     public static final Holder<Potion> LONG_LUCK = POTIONS.register("long_luck",
             () -> new Potion("luck", new MobEffectInstance(MobEffects.LUCK, 24000))
@@ -131,8 +130,18 @@ public class ModPotions {
     public static final Holder<Potion> STRONG_LUCK = POTIONS.register("strong_luck",
             () -> new Potion("luck", new MobEffectInstance(MobEffects.LUCK, 6000, 1))
     );
+    public static final Holder<Potion> BAD_LUCK = POTIONS.register("bad_luck",
+            () -> new Potion(new MobEffectInstance(MobEffects.UNLUCK, 6000))
+    );
+    public static final Holder<Potion> LONG_BAD_LUCK = POTIONS.register("long_bad_luck",
+            () -> new Potion("bad_luck", new MobEffectInstance(MobEffects.UNLUCK, 12000))
+    );
+    public static final Holder<Potion> STRONG_BAD_LUCK = POTIONS.register("strong_bad_luck",
+            () -> new Potion("bad_luck", new MobEffectInstance(MobEffects.UNLUCK, 3000))
+    );
     public static final Holder<Potion> SLOW_FALLING = POTIONS.register("slow_falling",
-            () -> new Potion(new MobEffectInstance(MobEffects.SLOW_FALLING, 6000)));
+            () -> new Potion(new MobEffectInstance(MobEffects.SLOW_FALLING, 6000))
+    );
     public static final Holder<Potion> LONG_SLOW_FALLING = POTIONS.register("long_slow_falling",
             () -> new Potion("slow_falling", new MobEffectInstance(MobEffects.SLOW_FALLING, 12000))
     );
@@ -221,6 +230,15 @@ public class ModPotions {
     public static final Holder<Potion> LONG_GLOWING = POTIONS.register("long_glowing",
             () -> new Potion("glowing", new MobEffectInstance(MobEffects.GLOWING, 24000))
     );
+    public static final Holder<Potion> SATURATION = POTIONS.register("saturation",
+            () -> new Potion(new MobEffectInstance(MobEffects.SATURATION, 12000))
+    );
+    public static final Holder<Potion> LONG_SATURATION = POTIONS.register("long_saturation",
+            () -> new Potion("saturation", new MobEffectInstance(MobEffects.SATURATION, 24000))
+    );
+    public static final Holder<Potion> STRONG_SATURATION = POTIONS.register("strong_saturation",
+            () -> new Potion("saturation", new MobEffectInstance(MobEffects.SATURATION, 6000, 1))
+    );
     public static final Holder<Potion> HUNGER = POTIONS.register("hunger",
             () -> new Potion(new MobEffectInstance(MobEffects.HUNGER, 6000))
     );
@@ -229,6 +247,21 @@ public class ModPotions {
     );
     public static final Holder<Potion> STRONG_HUNGER = POTIONS.register("strong_hunger",
             () -> new Potion("hunger", new MobEffectInstance(MobEffects.HUNGER, 3000, 1))
+    );
+    public static final Holder<Potion> WITHER = POTIONS.register("wither",
+            () -> new Potion(new MobEffectInstance(MobEffects.WITHER, 6000))
+    );
+    public static final Holder<Potion> LONG_WITHER = POTIONS.register("long_wither",
+            () -> new Potion("wither", new MobEffectInstance(MobEffects.WITHER, 12000))
+    );
+    public static final Holder<Potion> STRONG_WITHER = POTIONS.register("strong_wither",
+            () -> new Potion("wither", new MobEffectInstance(MobEffects.WITHER, 3000, 1))
+    );
+    public static final Holder<Potion> NAUSEA = POTIONS.register("nausea",
+            () -> new Potion(new MobEffectInstance(MobEffects.CONFUSION, 6000))
+    );
+    public static final Holder<Potion> LONG_NAUSEA = POTIONS.register("long_nausea",
+            () -> new Potion("nausea", new MobEffectInstance(MobEffects.CONFUSION, 12000))
     );
 
     public static final Holder<Potion> STICKY = POTIONS.register("sticky",

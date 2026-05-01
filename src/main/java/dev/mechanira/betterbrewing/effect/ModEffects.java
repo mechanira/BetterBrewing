@@ -25,13 +25,31 @@ public class ModEffects {
             () -> new BigEffect(MobEffectCategory.NEUTRAL, 0x91D031)
                     .addAttributeModifier(Attributes.SCALE,
                             ResourceLocation.fromNamespaceAndPath("minecraft", "big"), 1.0,
-                            AttributeModifier.Operation.ADD_MULTIPLIED_BASE));
+                            AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
+                    .addAttributeModifier(Attributes.STEP_HEIGHT,
+                            ResourceLocation.fromNamespaceAndPath("minecraft", "big"), 1.0,
+                            AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
+                    .addAttributeModifier(Attributes.BLOCK_INTERACTION_RANGE,
+                            ResourceLocation.fromNamespaceAndPath("minecraft", "big"), 1.0,
+                            AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
+                    .addAttributeModifier(Attributes.ENTITY_INTERACTION_RANGE,
+                            ResourceLocation.fromNamespaceAndPath("minecraft", "big"), 1.0,
+                            AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL));
 
     public static final Holder<MobEffect> SMALL = MOB_EFFECTS.register("small",
             () -> new BigEffect(MobEffectCategory.NEUTRAL, 0xD031C9)
                     .addAttributeModifier(Attributes.SCALE,
-                            ResourceLocation.fromNamespaceAndPath("minecraft", "small"), -0.5,
-                            AttributeModifier.Operation.ADD_MULTIPLIED_BASE));
+                            ResourceLocation.fromNamespaceAndPath("minecraft", "big"), -0.5,
+                            AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
+                    .addAttributeModifier(Attributes.STEP_HEIGHT,
+                            ResourceLocation.fromNamespaceAndPath("minecraft", "big"), -0.5,
+                            AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
+                    .addAttributeModifier(Attributes.BLOCK_INTERACTION_RANGE,
+                            ResourceLocation.fromNamespaceAndPath("minecraft", "big"), -0.5,
+                            AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
+                    .addAttributeModifier(Attributes.ENTITY_INTERACTION_RANGE,
+                            ResourceLocation.fromNamespaceAndPath("minecraft", "big"), -0.5,
+                            AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL));
 
     public static void register(IEventBus eventBus) {
         MOB_EFFECTS.register(eventBus);
