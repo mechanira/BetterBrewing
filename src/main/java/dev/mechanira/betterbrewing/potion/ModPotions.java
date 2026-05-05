@@ -14,6 +14,7 @@ public class ModPotions {
     public static final DeferredRegister<Potion> POTIONS =
             DeferredRegister.create(BuiltInRegistries.POTION, "minecraft");
 
+    /*
     public static final Holder<Potion> NIGHT_VISION = POTIONS.register("night_vision",
             () -> new Potion(new MobEffectInstance(MobEffects.NIGHT_VISION, 12000))
     );
@@ -157,6 +158,7 @@ public class ModPotions {
     public static final Holder<Potion> INFESTED = POTIONS.register("infested",
             () -> new Potion("infested", new MobEffectInstance(MobEffects.INFESTED, 12000))
     );
+    */
 
     public static final Holder<Potion> LEVITATION = POTIONS.register("levitation",
             () -> new Potion(new MobEffectInstance(MobEffects.LEVITATION, 1200))
